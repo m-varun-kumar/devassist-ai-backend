@@ -1,0 +1,29 @@
+# Maven
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Env & Secrets
+.env
+application-prod.properties
+src/main/resources/application.properties
+src/main/resources/application-dev.properties
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build files
+*.jar
+*.war
+
+# Others
+HELP.md
